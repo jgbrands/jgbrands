@@ -1,17 +1,22 @@
-# 👋 Hi! Welcome to my Github page 😁
+# Hi, I'm Gabriel 👋
 
-### 👨‍💻 About me:
-  - I'm currently a Computer Science undergraduate aiming to develop my skills in the tech market as a Software Developer/Engineer
-  - I'm particularly interested in the field of Computer Graphics, Artificial Intelligence and Game Development
+### Software Developer | Bachelor’s in Computer Science
 
-### 🏗️ Current Projects:
-  - Working on my porfolio website (link below, ! Work In Progress !)
-  - Studying neural networks and planning on future implementation
+Computer Science graduate and Software Developer focused primarily on backend development, with professional experience in enterprise applications, REST API development, database operations, system integrations, and process automation. Experienced in taking end-to-end ownership of software projects, from solution architecture and database design to implementation and deployment.
 
-### 📊 Stats:
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=JGBRANDS&show_icons=true&theme=highcontrast&langs_count=20&layout=compact)
+### 📫 Contact
 
-##
+**Email:** jgfernandesbrandao@gmail.com
 
-#### 🔗 Links:
 <a href="https://www.linkedin.com/in/jgbrands/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+
+## 📊 Stats
+
+<p align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=jgbrands&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&hide_rank=true" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jgbrands&layout=compact&langs_count=8&theme=github_dark&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=jgbrands&theme=github-dark-blue&hide_border=true" />
+</p>
